@@ -4,7 +4,7 @@ A beginner-friendly data entry dashboard built with **HTML, CSS, and JavaScript*
 
 ## Live Demo
 
-After publishing with GitHub Pages, add your live website link here:
+Visit the website here:
 
 ```text
 https://tipstrikpedia.github.io/data-entry-practice-dashboard/
